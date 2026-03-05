@@ -1,0 +1,11 @@
+Windows Registry Editor Version 5.00
+
+; ── TodoWidget – Run on login ───────────────────────────────────────────────
+; Double-click this .reg file AFTER placing TodoWidget.exe in the path below.
+; Edit the path to match where you put TodoWidget.exe.
+;
+; To REMOVE autostart, delete the key:
+;   HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run\TodoWidget
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run]
+"TodoWidget"="C:\\Users\\%USERNAME%\\AppData\\Local\\TodoWidget\\TodoWidget.exe"
